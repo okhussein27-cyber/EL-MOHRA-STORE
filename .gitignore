@@ -1,0 +1,17 @@
+# Secrets - never commit
+.dev.vars
+.env
+.env.*
+
+# Wrangler local state (sqlite copies of the local D1 database)
+.wrangler/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Dependencies
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
